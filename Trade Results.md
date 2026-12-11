@@ -5745,3 +5745,25 @@ No setups fired today.
 
 ---
 
+## 2026-12-12 00:10 IST
+
+**INDIA -- SIGNAL QUALITY** (2026-12-11)
+- Suggested: 2 trade(s) | Resolved: 0 | Still playing out: 2
+- None have hit their target or stop yet -- too soon to call any of them right or wrong.
+- 2 trade(s) still open, not yet counted above: JSWENERGY.NS (triple_ma_long), PNB.NS (triple_ma_short)
+
+**CRYPTO -- SIGNAL QUALITY** (2026-12-11)
+- Suggested: 3 trade(s) | Resolved: 1 | Still playing out: 2
+- If you'd taken all 1 resolved trades: 1 right, 0 wrong (100% correct)
+- Net profit (USD): +144.1
+  [+] XRP-USD triple_ma_short (short): +144.1
+- 2 trade(s) still open, not yet counted above: AVAX-USD (oi_divergence_long), AVAX-USD (triple_ma_short)
+
+**US -- SIGNAL QUALITY** (2026-12-11)
+- Suggested: 1 trade(s) | Resolved: 1 | Still playing out: 0
+- If you'd taken all 1 resolved trades: 1 right, 0 wrong (100% correct)
+- Net profit (USD): +451.6
+  [+] NIO triple_ma_long (long): +451.6
+
+---
+

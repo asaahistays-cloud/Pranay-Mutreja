@@ -22135,3 +22135,35 @@ Still open (too soon to say why it worked or not):
 
 ---
 
+## 2026-12-12 00:10 IST
+
+**INDIA -- WHY** (2026-12-11)
+- Fired: 4 | Resolved: 0 | Still open: 4
+
+Still open (too soon to say why it worked or not):
+  JSWENERGY.NS triple_ma_long (long) -- triggered: EMA(8/16/25) = 485.245/483.481/482.747, freshly aligned
+  PNB.NS triple_ma_short (short) -- triggered: EMA(8/16/25) = 148.846/149.568/150.27, freshly aligned
+  NTPC.NS triple_ma_long (long) -- triggered: EMA(8/16/25) = 319.928/319.355/319.002, freshly aligned
+  BANKINDIA.NS triple_ma_short (short) -- triggered: EMA(8/16/25) = 177.142/177.759/178.427, freshly aligned
+
+**CRYPTO -- WHY** (2026-12-11)
+- Fired: 4 | Resolved: 1 | Still open: 3
+
+[WIN] XRP-USD triple_ma_short (short) (+144.1)
+  Triggered: EMA(8/16/25) = 0.796139/0.797137/0.798274, freshly aligned
+  Outcome:   early exit -- the setup's own signal flipped/faded before price reached stop or target, so the bot cut it rather than wait for the trailing stop (validated exit, see monitor.py's trend_reversed()) (win)
+
+Still open (too soon to say why it worked or not):
+  NEAR-USD triple_ma_short (short) -- triggered: EMA(8/16/25) = 2.69242/2.69869/2.7082, freshly aligned
+  AVAX-USD oi_divergence_long (long) -- triggered: price_chg_1h=-0.005315, oi_chg_1h=-0.015891, oi_at_entry=8269082.605
+  AVAX-USD triple_ma_short (short) -- triggered: EMA(8/16/25) = 5.58791/5.59771/5.60602, freshly aligned
+
+**US -- WHY** (2026-12-11)
+- Fired: 1 | Resolved: 1 | Still open: 0
+
+[WIN] NIO triple_ma_long (long) (+451.6)
+  Triggered: EMA(8/16/25) = 2.46396/2.45137/2.43146, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (win)
+
+---
+
