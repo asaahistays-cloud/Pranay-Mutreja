@@ -5767,3 +5767,26 @@ No setups fired today.
 
 ---
 
+## 2026-12-17 00:05 IST
+
+**INDIA -- SIGNAL QUALITY** (2026-12-16)
+- Suggested: 2 trade(s) | Resolved: 2 | Still playing out: 0
+- If you'd taken all 2 resolved trades: 0 right, 2 wrong (0% correct)
+- Net loss (INR): -1.081e+04
+  [-] NMDC.NS triple_ma_long (long): -6,159
+  [-] PNB.NS breakdown_short (short): -4,649
+
+**CRYPTO -- SIGNAL QUALITY** (2026-12-16)
+- Suggested: 4 trade(s) | Resolved: 1 | Still playing out: 3
+- If you'd taken all 1 resolved trades: 0 right, 1 wrong (0% correct)
+- Net loss (USD): -99.68
+  [-] FET-USD triple_ma_short (short): -99.68
+- 3 trade(s) still open, not yet counted above: NEAR-USD (triple_ma_short), SOL-USD (triple_ma_short), AVAX-USD (triple_ma_short)
+
+**US -- SIGNAL QUALITY** (2026-12-16)
+- Suggested: 1 trade(s) | Resolved: 0 | Still playing out: 1
+- None have hit their target or stop yet -- too soon to call any of them right or wrong.
+- 1 trade(s) still open, not yet counted above: RIOT (triple_ma_long)
+
+---
+

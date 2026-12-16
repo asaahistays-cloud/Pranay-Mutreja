@@ -22167,3 +22167,67 @@ Still open (too soon to say why it worked or not):
 
 ---
 
+## 2026-12-17 00:05 IST
+
+**INDIA -- WHY** (2026-12-16)
+- Fired: 8 | Resolved: 8 | Still open: 0
+
+[WIN] SAIL.NS triple_ma_short (short) (+2,700)
+  Triggered: EMA(8/16/25) = 155.897/155.939/155.942, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (win)
+
+[WIN] NATIONALUM.NS triple_ma_short (short) (+4,796)
+  Triggered: EMA(8/16/25) = 296.678/297.161/297.269, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (win)
+
+[LOSS] NMDC.NS triple_ma_long (long) (-6,159)
+  Triggered: EMA(8/16/25) = 66.6203/66.6096/66.5765, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via eod_settlement; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+[LOSS] JSWENERGY.NS triple_ma_short (short) (-1,917)
+  Triggered: EMA(8/16/25) = 491.728/493.131/494.028, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via eod_settlement; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+[LOSS] PNB.NS breakdown_short (short) (-4,649)
+  Triggered: broke range low 144.1 on vol 1,230,280 vs avg 728,677, trend EMA 143.1; India gate: RSI 24.85 / VWAP 143.4 (rsi<40 and close<=vwap)
+  Outcome:   real stop-loss -- no favorable move before the stop hit (no edge at entry)
+  Diagnosis: [STOP OVERSHOOT] intended risk 0.7932/unit, actual loss 1.32/unit (1.7x) -- price moved past the stop faster than the bot's bar-close check could exit; a violent move against the position, amplified by simulation lag rather than a bad entry call
+
+[LOSS] SUZLON.NS triple_ma_long (long) (-3,412)
+  Triggered: EMA(8/16/25) = 34.1708/34.1506/34.0979, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via eod_settlement; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+[LOSS] NTPC.NS triple_ma_long (long) (-1,019)
+  Triggered: EMA(8/16/25) = 319.696/319.442/319.293, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via eod_settlement; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+[LOSS] HUDCO.NS triple_ma_short (short) (-2,165)
+  Triggered: EMA(8/16/25) = 150.457/151.034/151.339, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via eod_settlement; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+**CRYPTO -- WHY** (2026-12-16)
+- Fired: 4 | Resolved: 1 | Still open: 3
+
+[LOSS] FET-USD triple_ma_short (short) (-99.68)
+  Triggered: EMA(8/16/25) = 0.080289/0.080623/0.080884, freshly aligned
+  Outcome:   early exit -- the setup's own signal flipped/faded before price reached stop or target, so the bot cut it rather than wait for the trailing stop (validated exit, see monitor.py's trend_reversed()) (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via trend_reversed; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+Still open (too soon to say why it worked or not):
+  NEAR-USD triple_ma_short (short) -- triggered: EMA(8/16/25) = 2.30286/2.31674/2.32375, freshly aligned
+  SOL-USD triple_ma_short (short) -- triggered: EMA(8/16/25) = 55.4369/55.4972/55.5111, freshly aligned
+  AVAX-USD triple_ma_short (short) -- triggered: EMA(8/16/25) = 5.54839/5.56677/5.57565, freshly aligned
+
+**US -- WHY** (2026-12-16)
+- Fired: 1 | Resolved: 0 | Still open: 1
+
+Still open (too soon to say why it worked or not):
+  RIOT triple_ma_long (long) -- triggered: EMA(8/16/25) = 16.3383/16.292/16.2773, freshly aligned
+
+---
+
