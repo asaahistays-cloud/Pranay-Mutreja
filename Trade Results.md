@@ -5790,3 +5790,33 @@ No setups fired today.
 
 ---
 
+## 2026-12-19 00:13 IST
+
+**INDIA -- SIGNAL QUALITY** (2026-12-18)
+- Suggested: 1 trade(s) | Resolved: 1 | Still playing out: 0
+- If you'd taken all 1 resolved trades: 1 right, 0 wrong (100% correct)
+- Net profit (INR): +4,328
+  [+] NATIONALUM.NS triple_ma_long (long): +4,328
+
+**CRYPTO -- SIGNAL QUALITY** (2026-12-18)
+- Suggested: 6 trade(s) | Resolved: 2 | Still playing out: 4
+- If you'd taken all 2 resolved trades: 1 right, 1 wrong (50% correct)
+- Net loss (USD): -241
+  [-] SOL-USD oi_divergence_long (long): -297.3
+  [+] NEAR-USD triple_ma_short (short): +56.29
+- 4 trade(s) still open, not yet counted above: ETH-USD (triple_ma_short), XRP-USD (triple_ma_short), BTC-USD (triple_ma_short), FET-USD (oi_divergence_long)
+
+**US -- SIGNAL QUALITY** (2026-12-18)
+- Suggested: 1 trade(s) | Resolved: 1 | Still playing out: 0
+- If you'd taken all 1 resolved trades: 1 right, 0 wrong (100% correct)
+- Net profit (USD): +930.4
+  [+] T triple_ma_long (long): +930.4
+
+**INDIA FUTURES (MANUAL) -- SIGNAL QUALITY** (2026-12-18)
+- Suggested: 1 trade(s) | Resolved: 1 | Still playing out: 0
+- If you'd taken all 1 resolved trades: 1 right, 0 wrong (100% correct)
+- Net profit (INR): +1,170
+  [+] NIFTY-FUT triple_ma_long (long): +1,170
+
+---
+

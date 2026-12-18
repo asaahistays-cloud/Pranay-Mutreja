@@ -22231,3 +22231,136 @@ Still open (too soon to say why it worked or not):
 
 ---
 
+## 2026-12-19 00:13 IST
+
+**INDIA -- WHY** (2026-12-18)
+- Fired: 8 | Resolved: 8 | Still open: 0
+
+[WIN] VEDL.NS range_long_rejection (long) (+6,126)
+  Triggered: wicked to 227.4 near range low [231, 246.1], closed back inside; India gate: RSI 67.29 / VWAP 226.7 (rsi>60 and close>=vwap)
+  Outcome:   session ended before stop or target hit -- settled at the day's close (win)
+
+[WIN] NATIONALUM.NS triple_ma_long (long) (+4,328)
+  Triggered: EMA(8/16/25) = 300.632/299.813/298.816, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (win)
+
+[WIN] NMDC.NS triple_ma_long (long) (+4,310)
+  Triggered: EMA(8/16/25) = 66.1306/66.0991/66.0821, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (win)
+
+[WIN] JSWENERGY.NS triple_ma_long (long) (+3,528)
+  Triggered: EMA(8/16/25) = 496.18/495.812/495.357, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (win)
+
+[LOSS] NTPC.NS triple_ma_long (long) (-1,325)
+  Triggered: EMA(8/16/25) = 320.374/319.908/319.581, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via eod_settlement; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+[WIN] BANKINDIA.NS triple_ma_long (long) (+7,316)
+  Triggered: EMA(8/16/25) = 168.787/168.517/168.05, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (win)
+
+[WIN] HUDCO.NS triple_ma_long (long) (+4,133)
+  Triggered: EMA(8/16/25) = 149.873/149.556/149.42, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (win)
+
+[LOSS] ETERNAL.NS triple_ma_long (long) (-1,876)
+  Triggered: EMA(8/16/25) = 410.898/410.075/409.535, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via eod_settlement; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+**CRYPTO -- WHY** (2026-12-18)
+- Fired: 11 | Resolved: 3 | Still open: 8
+
+[LOSS] SOL-USD oi_divergence_long (long) (-297.3)
+  Triggered: price_chg_1h=-0.0138, oi_chg_1h=-0.019228, oi_at_entry=186792005.2255
+  Outcome:   real stop-loss -- no favorable move before the stop hit (no edge at entry)
+  Diagnosis: [STOP OVERSHOOT] intended risk 0.2893/unit, actual loss 0.86/unit (3.0x) -- price moved past the stop faster than the bot's bar-close check could exit; a violent move against the position, amplified by simulation lag rather than a bad entry call
+
+[WIN] NEAR-USD triple_ma_short (short) (+56.29)
+  Triggered: EMA(8/16/25) = 2.30739/2.3158/2.3195, freshly aligned
+  Outcome:   early exit -- the setup's own signal flipped/faded before price reached stop or target, so the bot cut it rather than wait for the trailing stop (validated exit, see monitor.py's trend_reversed()) (win)
+
+[WIN] FET-USD oi_divergence_long (long) (+348.6)
+  Triggered: price_chg_1h=-0.025068, oi_chg_1h=-0.015524, oi_at_entry=1895184.6969
+  Outcome:   early exit -- the setup's own signal flipped/faded before price reached stop or target, so the bot cut it rather than wait for the trailing stop (validated exit, see monitor.py's trend_reversed()) (win)
+
+Still open (too soon to say why it worked or not):
+  ETH-USD triple_ma_short (short) -- triggered: EMA(8/16/25) = 1,451.04/1,457.85/1,462.2, freshly aligned
+  SOL-USD triple_ma_short (short) -- triggered: EMA(8/16/25) = 56.4398/56.7247/56.9315, freshly aligned
+  XRP-USD triple_ma_short (short) -- triggered: EMA(8/16/25) = 0.7616/0.76237/0.763678, freshly aligned
+  AVAX-USD triple_ma_short (short) -- triggered: EMA(8/16/25) = 5.90087/5.90476/5.91368, freshly aligned
+  FET-USD triple_ma_short (short) -- triggered: EMA(8/16/25) = 0.090214/0.090461/0.090635, freshly aligned
+  BTC-USD triple_ma_short (short) -- triggered: EMA(8/16/25) = 44,432.8/44,545.3/44,632.5, freshly aligned
+  NEAR-USD triple_ma_short (short) -- triggered: EMA(8/16/25) = 2.24302/2.24814/2.25164, freshly aligned
+  FET-USD oi_divergence_long (long) -- triggered: price_chg_1h=-0.007236, oi_chg_1h=-0.017647, oi_at_entry=1786370.8244
+
+**US -- WHY** (2026-12-18)
+- Fired: 11 | Resolved: 11 | Still open: 0
+
+[WIN] T triple_ma_long (long) (+930.4)
+  Triggered: EMA(8/16/25) = 22.5463/22.5038/22.4546, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (win)
+
+[WIN] NCLH triple_ma_long (long) (+1,871)
+  Triggered: EMA(8/16/25) = 17.8967/17.8805/17.867, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (win)
+
+[WIN] DAL triple_ma_long (long) (+319.3)
+  Triggered: EMA(8/16/25) = 79.7575/79.6451/79.6209, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (win)
+
+[LOSS] F triple_ma_long (long) (-55.05)
+  Triggered: EMA(8/16/25) = 11.6382/11.6204/11.5912, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via eod_settlement; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+[WIN] VZ triple_ma_long (long) (+800.7)
+  Triggered: EMA(8/16/25) = 48.0226/47.9489/47.8838, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (win)
+
+[LOSS] RIVN triple_ma_long (long) (-799)
+  Triggered: EMA(8/16/25) = 11.8989/11.8767/11.858, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via eod_settlement; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+[WIN] OXY triple_ma_long (long) (+91.48)
+  Triggered: EMA(8/16/25) = 49.2641/49.1552/48.9985, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (win)
+
+[WIN] MARA triple_ma_long (long) (+349.4)
+  Triggered: EMA(8/16/25) = 4.69611/4.6815/4.6303, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (win)
+
+[WIN] NEM triple_ma_long (long) (+547.6)
+  Triggered: EMA(8/16/25) = 104.129/103.912/103.703, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (win)
+
+[LOSS] RIOT triple_ma_long (long) (-61.84)
+  Triggered: EMA(8/16/25) = 17.6779/17.6595/17.5083, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via eod_settlement; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+[LOSS] NIO triple_ma_long (long) (-609.1)
+  Triggered: EMA(8/16/25) = 2.55366/2.55085/2.54832, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via eod_settlement; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+**INDIA FUTURES (MANUAL) -- WHY** (2026-12-18)
+- Fired: 3 | Resolved: 3 | Still open: 0
+
+[WIN] NIFTY-FUT triple_ma_long (long) (+1,170)
+  Triggered: EMA(8/16/25) = 25,731.3/25,708.7/25,691.4, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (win)
+
+[WIN] BANKNIFTY-FUT triple_ma_long (long) (+1,311)
+  Triggered: EMA(8/16/25) = 63,756.9/63,689.7/63,632.8, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (win)
+
+[WIN] SENSEX-FUT triple_ma_long (long) (+1,091)
+  Triggered: EMA(8/16/25) = 83,734.4/83,673.9/83,631.1, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (win)
+
+---
+
