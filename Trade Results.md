@@ -5820,3 +5820,23 @@ No setups fired today.
 
 ---
 
+## 2026-12-21 00:14 IST
+
+**INDIA -- SIGNAL QUALITY** (2026-12-20)
+No setups fired today.
+
+**CRYPTO -- SIGNAL QUALITY** (2026-12-20)
+- Suggested: 5 trade(s) | Resolved: 4 | Still playing out: 1
+- If you'd taken all 4 resolved trades: 2 right, 2 wrong (50% correct)
+- Net profit (USD): +72.89
+  [-] BTC-USD triple_ma_short (short): -68.23
+  [+] BTC-USD triple_ma_short (short): +164.7
+  [-] NEAR-USD oi_divergence_long (long): -110.2
+  [+] ETH-USD triple_ma_short (short): +86.69
+- 1 trade(s) still open, not yet counted above: SOL-USD (oi_divergence_long)
+
+**US -- SIGNAL QUALITY** (2026-12-20)
+No setups fired today.
+
+---
+

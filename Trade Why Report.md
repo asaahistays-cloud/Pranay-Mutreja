@@ -22364,3 +22364,79 @@ Still open (too soon to say why it worked or not):
 
 ---
 
+## 2026-12-21 00:14 IST
+
+**INDIA -- WHY** (2026-12-20)
+No setups fired.
+
+**CRYPTO -- WHY** (2026-12-20)
+- Fired: 15 | Resolved: 13 | Still open: 2
+
+[LOSS] BTC-USD triple_ma_short (short) (-68.23)
+  Triggered: EMA(8/16/25) = 46,939.5/46,999/47,029.8, freshly aligned
+  Outcome:   early exit -- the setup's own signal flipped/faded before price reached stop or target, so the bot cut it rather than wait for the trailing stop (validated exit, see monitor.py's trend_reversed()) (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via trend_reversed; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+[LOSS] ETH-USD triple_ma_short (short) (-129)
+  Triggered: EMA(8/16/25) = 1,546.22/1,550.01/1,552.91, freshly aligned
+  Outcome:   early exit -- the setup's own signal flipped/faded before price reached stop or target, so the bot cut it rather than wait for the trailing stop (validated exit, see monitor.py's trend_reversed()) (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via trend_reversed; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+[LOSS] SOL-USD triple_ma_short (short) (-67.14)
+  Triggered: EMA(8/16/25) = 59.8825/59.9982/60.0418, freshly aligned
+  Outcome:   early exit -- the setup's own signal flipped/faded before price reached stop or target, so the bot cut it rather than wait for the trailing stop (validated exit, see monitor.py's trend_reversed()) (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via trend_reversed; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+[LOSS] NEAR-USD triple_ma_short (short) (-144.7)
+  Triggered: EMA(8/16/25) = 2.38157/2.38404/2.38905, freshly aligned
+  Outcome:   early exit -- the setup's own signal flipped/faded before price reached stop or target, so the bot cut it rather than wait for the trailing stop (validated exit, see monitor.py's trend_reversed()) (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via trend_reversed; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+[LOSS] FET-USD triple_ma_short (short) (-101.2)
+  Triggered: EMA(8/16/25) = 0.08918/0.089609/0.089843, freshly aligned
+  Outcome:   early exit -- the setup's own signal flipped/faded before price reached stop or target, so the bot cut it rather than wait for the trailing stop (validated exit, see monitor.py's trend_reversed()) (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via trend_reversed; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+[WIN] BTC-USD triple_ma_short (short) (+164.7)
+  Triggered: EMA(8/16/25) = 46,966.7/46,995.3/47,014.7, freshly aligned
+  Outcome:   early exit -- the setup's own signal flipped/faded before price reached stop or target, so the bot cut it rather than wait for the trailing stop (validated exit, see monitor.py's trend_reversed()) (win)
+
+[WIN] XRP-USD triple_ma_short (short) (+70.18)
+  Triggered: EMA(8/16/25) = 0.789551/0.790735/0.791468, freshly aligned
+  Outcome:   early exit -- the setup's own signal flipped/faded before price reached stop or target, so the bot cut it rather than wait for the trailing stop (validated exit, see monitor.py's trend_reversed()) (win)
+
+[WIN] AVAX-USD triple_ma_short (short) (+106.7)
+  Triggered: EMA(8/16/25) = 6.09356/6.10803/6.1154, freshly aligned
+  Outcome:   early exit -- the setup's own signal flipped/faded before price reached stop or target, so the bot cut it rather than wait for the trailing stop (validated exit, see monitor.py's trend_reversed()) (win)
+
+[LOSS] NEAR-USD oi_divergence_long (long) (-110.2)
+  Triggered: price_chg_1h=-0.0122, oi_chg_1h=-0.019226, oi_at_entry=33009070.243
+  Outcome:   real stop-loss -- no favorable move before the stop hit (no edge at entry)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited within its intended risk; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+[LOSS] FET-USD oi_divergence_long (long) (-504.1)
+  Triggered: price_chg_1h=-0.015412, oi_chg_1h=-0.026437, oi_at_entry=1918849.9068
+  Outcome:   real stop-loss -- no favorable move before the stop hit (no edge at entry)
+  Diagnosis: [STOP OVERSHOOT] intended risk 0.0006329/unit, actual loss 0.00319/unit (5.0x) -- price moved past the stop faster than the bot's bar-close check could exit; a violent move against the position, amplified by simulation lag rather than a bad entry call
+
+[WIN] ETH-USD triple_ma_short (short) (+86.69)
+  Triggered: EMA(8/16/25) = 1,547.29/1,547.49/1,548.59, freshly aligned
+  Outcome:   early exit -- the setup's own signal flipped/faded before price reached stop or target, so the bot cut it rather than wait for the trailing stop (validated exit, see monitor.py's trend_reversed()) (win)
+
+[WIN] NEAR-USD triple_ma_short (short) (+110.1)
+  Triggered: EMA(8/16/25) = 2.38497/2.38529/2.38775, freshly aligned
+  Outcome:   early exit -- the setup's own signal flipped/faded before price reached stop or target, so the bot cut it rather than wait for the trailing stop (validated exit, see monitor.py's trend_reversed()) (win)
+
+[WIN] FET-USD triple_ma_short (short) (+37.21)
+  Triggered: EMA(8/16/25) = 0.084758/0.084972/0.085543, freshly aligned
+  Outcome:   early exit -- the setup's own signal flipped/faded before price reached stop or target, so the bot cut it rather than wait for the trailing stop (validated exit, see monitor.py's trend_reversed()) (win)
+
+Still open (too soon to say why it worked or not):
+  SOL-USD oi_divergence_long (long) -- triggered: price_chg_1h=-0.008707, oi_chg_1h=-0.025702, oi_at_entry=196677640.652
+  XRP-USD oi_divergence_long (long) -- triggered: price_chg_1h=-0.01334, oi_chg_1h=-0.035636, oi_at_entry=75387395.5668
+
+**US -- WHY** (2026-12-20)
+No setups fired.
+
+---
+
