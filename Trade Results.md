@@ -5840,3 +5840,22 @@ No setups fired today.
 
 ---
 
+## 2026-12-27 00:04 IST
+
+**INDIA -- SIGNAL QUALITY** (2026-12-26)
+No setups fired today.
+
+**CRYPTO -- SIGNAL QUALITY** (2026-12-26)
+- Suggested: 4 trade(s) | Resolved: 3 | Still playing out: 1
+- If you'd taken all 3 resolved trades: 0 right, 3 wrong (0% correct)
+- Net loss (USD): -406.3
+  [-] BTC-USD triple_ma_short (short): -167.5
+  [-] BTC-USD triple_ma_long (long): -151.9
+  [-] BTC-USD triple_ma_short (short): -86.93
+- 1 trade(s) still open, not yet counted above: NEAR-USD (triple_ma_short)
+
+**US -- SIGNAL QUALITY** (2026-12-26)
+No setups fired today.
+
+---
+
