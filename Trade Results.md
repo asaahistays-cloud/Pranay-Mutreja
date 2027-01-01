@@ -5859,3 +5859,24 @@ No setups fired today.
 
 ---
 
+## 2027-01-02 00:14 IST
+
+**INDIA -- SIGNAL QUALITY** (2027-01-01)
+No setups fired today.
+
+**CRYPTO -- SIGNAL QUALITY** (2027-01-01)
+- Suggested: 3 trade(s) | Resolved: 2 | Still playing out: 1
+- If you'd taken all 2 resolved trades: 0 right, 2 wrong (0% correct)
+- Net loss (USD): -212.6
+  [-] SOL-USD triple_ma_short (short): -145.8
+  [-] BTC-USD triple_ma_short (short): -66.8
+- 1 trade(s) still open, not yet counted above: BTC-USD (triple_ma_long)
+
+**US -- SIGNAL QUALITY** (2027-01-01)
+- Suggested: 1 trade(s) | Resolved: 1 | Still playing out: 0
+- If you'd taken all 1 resolved trades: 1 right, 0 wrong (100% correct)
+- Net profit (USD): +226.5
+  [+] T triple_ma_long (long): +226.5
+
+---
+

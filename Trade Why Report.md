@@ -22531,3 +22531,65 @@ No setups fired.
 
 ---
 
+## 2027-01-02 00:14 IST
+
+**INDIA -- WHY** (2027-01-01)
+No setups fired.
+
+**CRYPTO -- WHY** (2027-01-01)
+- Fired: 7 | Resolved: 4 | Still open: 3
+
+[LOSS] SOL-USD triple_ma_short (short) (-145.8)
+  Triggered: EMA(8/16/25) = 59.3009/59.4646/59.7281, freshly aligned
+  Outcome:   early exit -- the setup's own signal flipped/faded before price reached stop or target, so the bot cut it rather than wait for the trailing stop (validated exit, see monitor.py's trend_reversed()) (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via trend_reversed; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+[LOSS] FET-USD triple_ma_short (short) (-91.38)
+  Triggered: EMA(8/16/25) = 0.071003/0.071199/0.07156, freshly aligned
+  Outcome:   early exit -- the setup's own signal flipped/faded before price reached stop or target, so the bot cut it rather than wait for the trailing stop (validated exit, see monitor.py's trend_reversed()) (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via trend_reversed; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+[LOSS] BTC-USD triple_ma_short (short) (-66.8)
+  Triggered: EMA(8/16/25) = 49,203.7/49,226.4/49,276.3, freshly aligned
+  Outcome:   early exit -- the setup's own signal flipped/faded before price reached stop or target, so the bot cut it rather than wait for the trailing stop (validated exit, see monitor.py's trend_reversed()) (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via trend_reversed; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+[LOSS] ETH-USD triple_ma_short (short) (-200.2)
+  Triggered: EMA(8/16/25) = 1,590.84/1,591.85/1,593.04, freshly aligned
+  Outcome:   early exit -- the setup's own signal flipped/faded before price reached stop or target, so the bot cut it rather than wait for the trailing stop (validated exit, see monitor.py's trend_reversed()) (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via trend_reversed; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+Still open (too soon to say why it worked or not):
+  BTC-USD triple_ma_long (long) -- triggered: EMA(8/16/25) = 49,422.1/49,375.5/49,337.5, freshly aligned
+  XRP-USD triple_ma_long (long) -- triggered: EMA(8/16/25) = 0.74609/0.744512/0.743412, freshly aligned
+  AVAX-USD triple_ma_long (long) -- triggered: EMA(8/16/25) = 5.56988/5.55498/5.54298, freshly aligned
+
+**US -- WHY** (2027-01-01)
+- Fired: 5 | Resolved: 5 | Still open: 0
+
+[WIN] T triple_ma_long (long) (+226.5)
+  Triggered: EMA(8/16/25) = 24.1819/24.157/24.1556, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (win)
+
+[LOSS] RIVN triple_ma_long (long) (-428.9)
+  Triggered: EMA(8/16/25) = 12.7772/12.7274/12.6976, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via eod_settlement; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+[LOSS] GM triple_ma_long (long) (-198.9)
+  Triggered: EMA(8/16/25) = 90.3302/90.1682/90.1132, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via eod_settlement; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+[LOSS] RIOT triple_ma_long (long) (-166.6)
+  Triggered: EMA(8/16/25) = 17.0267/16.9774/16.9772, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via eod_settlement; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+[LOSS] NIO triple_ma_long (long) (+0)
+  Triggered: EMA(8/16/25) = 2.50723/2.49782/2.49311, freshly aligned
+  Outcome:   session ended before stop or target hit -- settled at the day's close (loss)
+  Diagnosis: [market read wrong] no anomaly found -- setup fired per its own rules and exited via eod_settlement; the market simply moved the other way this time (normal strategy variance, not a bug)
+
+---
+
